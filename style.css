@@ -237,8 +237,9 @@ section {
 
 /* home */
 .main-home {
-    background: linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0)), url('Assets/Images/background\ 1.jpg') no-repeat fixed center/cover;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0)), url('Assets/Images/background\ 1.jpg') no-repeat center/cover;
     min-height: 100vh;
+    min-height: 100svh; 
     display: flex;
     align-items: center;
     justify-content: center;
